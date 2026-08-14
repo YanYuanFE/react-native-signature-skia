@@ -1,0 +1,42 @@
+{
+  "name": "react-native-signature-skia",
+  "version": "0.1.0",
+  "description": "Headless, WebView-free signature pad for React Native and Expo, powered by @shopify/react-native-skia. Data-compatible with react-native-signature-canvas.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "react-native": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/algorithm.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "signature",
+    "signature-pad",
+    "canvas",
+    "skia",
+    "drawing"
+  ],
+  "author": "YanYuanFE",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YanYuanFE/react-native-signature-skia.git"
+  },
+  "peerDependencies": {
+    "@shopify/react-native-skia": ">=1.0.0",
+    "react": ">=18",
+    "react-native": ">=0.71"
+  },
+  "devDependencies": {
+    "@shopify/react-native-skia": "^2.0.0",
+    "@types/react": "^19.0.0",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "typescript": "^5.5.0"
+  }
+}
